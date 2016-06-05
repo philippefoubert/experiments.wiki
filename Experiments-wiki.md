@@ -1,4 +1,3 @@
-# Experiments wiki
 ## Interoperability experiments
 ### qtgl_interop_01
 QT + OpenGL interoperability - Demonstration app based on the QGLWidget class.
